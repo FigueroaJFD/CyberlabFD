@@ -1,0 +1,42 @@
+# Imagenes ISO
+/01_ISO/
+
+# Maquinas virtuales
+/02_MaquinasVirtuales/
+
+# Copias de seguridad
+/08_Backups/
+
+# Archivos de virtualizacion
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.vbox
+
+# Informacion sensible
+.env
+.env.*
+*.pem
+*.key
+*.kdbx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+desktop.ini
